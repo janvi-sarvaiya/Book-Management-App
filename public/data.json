@@ -1,0 +1,39 @@
+{
+  "book": [
+    {
+      "id": "c57f",
+      "title": "javascript",
+      "author": "john doe",
+      "publishYear": "2022-10-18T18:30:00.000Z",
+      "price": 350
+    },
+    {
+      "id": "8f01",
+      "title": "history",
+      "author": "alex thomas",
+      "publishYear": "2022-10-07T18:30:00.000Z",
+      "price": 460
+    },
+    {
+      "id": "d374",
+      "title": "react js ",
+      "author": "abc ",
+      "publishYear": "2025-10-14T18:30:00.000Z",
+      "price": 400
+    },
+    {
+      "id": "8e1f",
+      "title": "java",
+      "author": "john",
+      "publishYear": "2026-01-13T18:30:00.000Z",
+      "price": 300
+    },
+    {
+      "id": "e335",
+      "title": "c++",
+      "author": "devid",
+      "publishYear": "2025-10-07T18:30:00.000Z",
+      "price": 400
+    }
+  ]
+}
